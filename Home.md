@@ -63,4 +63,10 @@ Welcome to the GSEXP wiki!
 
   options:
 
+  --lh-thres
+
+  --flip
+
+  -o-likelihood
+
 * **Dist**
