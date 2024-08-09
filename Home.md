@@ -3,7 +3,9 @@ Welcome to the GSEXP wiki!
 
 ## Tool commands and options
 ### Analysis modules
-* **SigFreq**
+* **SigFreq**  
+  
+  Fixed-frequency based signature profiling module. This module uses fixed frequency-based brackets to determine the signature category of each sample group. This analytic module provides the most straightforward and intuitive result on characteristic genetic variants that sets certain sample groups apart from others. Typically, higher stringency of the frequency brackets brings higher specificity at the risk of losing sensitivity. We recommend users to start signature analyses with this module especially when fewer prior information is known about the signature enrichment pattern of the cohort being studied.
   
   options:
 
@@ -20,6 +22,8 @@ Welcome to the GSEXP wiki!
   *--flip*	By default, the tool set variant alleles as candidate signature alleles. Users need to invoke this option to evaluate the signature candidacy of the reference allele.
 
 * **SigMl**
+  
+  Machine learning based signature profiling module. This module evaluates the cross-group distribution pattern of candidate signature variants from repetitive independent subsampling and learns the optimized classification boundary using the signature profile generated with fixed-frequency based profiling module under stringent frequency constraints. 
 
   options:
 
