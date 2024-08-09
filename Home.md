@@ -1,12 +1,66 @@
 Welcome to the GSEXP wiki!
 
 
-## Generic options
-![image](https://github.com/user-attachments/assets/23b4e8b7-255d-46a8-b639-a0caa9a791bc)
+## Tool commands and options
 
 
-### 
+### Generic I/O options
+* -p
+* -i
+* -o
+* -d
+* -t 
+
+### Generic filter options
+* -min-sample
+* -min-depth
+* -min-tar
+* -min-ref
+* -min-total-sample
+* -ann-flag
+
+### Analysis modules
+* **SigFreq**
+  
+  options:
+
+  --group-num
+
+  --tar-lower
+
+  --tar-upper
+
+  --ref-lower
+
+  --ref-upper
+
+  --flip
+
+* **SigMl**
+
+  options:
+
+  --subsample-frac
+
+  --subsample-run
+
+  --subsample-seed
+
+  -o-likelihood
+
+  --group-num
+
+  --tar-lower
+
+  --tar-upper
+
+  --ref-lower
+
+  --ref-upper
 
 
+* **SigLh**
 
+  options:
 
+* **Dist**
