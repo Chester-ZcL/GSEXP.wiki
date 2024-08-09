@@ -29,39 +29,39 @@ Welcome to the GSEXP wiki!
   
   options:
 
-  --group-num
+  *--group-num*	Number of groups included for shared signature discovery. For example, when set as one, the tool searches for signatures exclusively owned by a single sample group. When set as two, the tool searches for signatures exclusively shared by all samples from two different sample groups. The default value is one.
 
-  --tar-lower
+  *--tar-lower*	Target group lower signature variant frequency boundary. The default value is set at 0.5.
 
-  --tar-upper
+  *--tar-upper*	Target group upper signature variant frequency boundary. The default value is set at 1.0.
 
-  --ref-lower
+  *--ref-lower*	Reference group lower non-signature variant frequency boundary. The default value is set at 0.0.
 
-  --ref-upper
+  *--ref-upper*	Reference group upper non-signature variant frequency boundary. The default value is set at 0.5.
 
-  --flip
+  *--flip*	By default, the tool set variant alleles as candidate signature alleles. Users need to invoke this option to evaluate the signature candidacy of the reference allele.
 
 * **SigMl**
 
   options:
 
-  --subsample-frac
+  *--subsample-frac*	Fraction of subsamples used for training the classification boundary. The default value is set at 1.0. 
 
-  --subsample-run
+  *--subsample-run*	Number of subsampling runs to perform for the training of classification boundary. The default value is set at 10.
 
-  --subsample-seed
+  *--subsample-seed*	Random seed used for subsampling. The default value is set as “123”.
 
-  -o-likelihood
+  *-o-likelihood*	Name of output likelihood table file per locus and per group.
 
-  --group-num
+  *--group-num*	Number of groups included for shared signature discovery. For example, when set as one, the tool searches for signatures exclusively owned by a single sample group. When set as two, the tool searches for signatures exclusively shared by all samples from two different sample groups. The default value is one.
 
-  --tar-lower
+  *--tar-lower*	Target group lower signature variant frequency boundary. The default value is set at 0.5.
 
-  --tar-upper
+  *--tar-upper*	Target group upper signature variant frequency boundary. The default value is set at 1.0.
 
-  --ref-lower
+  *--ref-lower*	Reference group lower non-signature variant frequency boundary. The default value is set at 0.0.
 
-  --ref-upper
+  *--ref-upper*	Reference group upper non-signature variant frequency boundary. The default value is set at 0.5.
 
 
 * **SigLh**  
