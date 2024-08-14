@@ -93,5 +93,7 @@ as the classification boundary to determine if a sample group is either a signat
 
   *--min-total-sample*	Minimum number of total valid samples for a locus to be qualified as a candidate signature locus. This is locus-level filter.
 
+  *--var-type*  Target variant category to include in the current analysis. Available options include biSNP(bi-allelic SNP), biINDEL(bi-allelic INDEL), multiSNP(multi-allelic SNP), multiINDEL(multi-allelic INDEL) and OTHER.
+
   *--ann-flag*	Target annotation flag for a locus to be considered as a candidate locus. When invoked, the tool will search the annotation field of each variant locus and qualify locus with a matched pattern with the specified flag as candidate signature locus. This is a locus-level filter.
 
