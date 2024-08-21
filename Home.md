@@ -2,6 +2,8 @@ Welcome to the GSEXP wiki!
 
 ## Descriptions
 
+## Files and formats
+
 
 ## Tool commands and options
 ### Analysis modules
