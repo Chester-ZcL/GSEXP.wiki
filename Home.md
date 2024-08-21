@@ -67,7 +67,7 @@ as the classification boundary to determine if a sample group is either a signat
 
 
 
-### Other generic options
+### Generic options
 
 * **I/O options**
 
