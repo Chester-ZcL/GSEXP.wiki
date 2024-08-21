@@ -99,4 +99,4 @@ as the classification boundary to determine if a sample group is either a signat
 
   *--ann-flag*	Target annotation flag for a locus to be considered as a candidate locus. When invoked, the tool will search the annotation field of each variant locus and qualify locus with a matched pattern with the specified flag as candidate signature locus. This is a locus-level filter.
 
-## Nextflow pipeline integration
+## Pipeline integration with nextflow
